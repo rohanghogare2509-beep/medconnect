@@ -42,7 +42,7 @@ Before you begin, ensure you have the following installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/medconnect.git
+git clone https://github.com/rohanghogare2509-beep/medconnect.git
 cd medconnect
 ```
 
